@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SOS Intervention</string>
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
+    <string name="aucun_expert">Aucun expert trouvé</string>
+    <string name="icone_specialite">Icône de la spécialité</string>
+    <string name="appeler">Appeler</string>
+    <string name="localiser">Localiser</string>
+    <string name="demander_devis">Demander un devis</string>
+</resources>
