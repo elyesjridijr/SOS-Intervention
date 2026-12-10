@@ -3,4 +3,9 @@
     <color name="primaire">#E65100</color>
     <color name="primaire_sombre">#BF360C</color>
     <color name="accent">#FF6D00</color>
+    <color name="divider">#DDDDDD</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="indisponible_bg">#E0E0E0</color>
+    <color name="tarif_indisponible">#FF0000</color>
 </resources>
