@@ -7,4 +7,7 @@
     <string name="appeler">Appeler</string>
     <string name="localiser">Localiser</string>
     <string name="demander_devis">Demander un devis</string>
+    <string name="compteur_experts_tous">%d intervenants</string>
+    <string name="compteur_experts_disponibles">%d intervenants disponibles</string>
+    <string name="tarif_format">%.0f DT/h</string>
 </resources>
